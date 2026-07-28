@@ -1,0 +1,22 @@
+{
+  "name": "tiny-router-spa-history",
+  "version": "0.1.0",
+  "description": "A client-side SPA router from scratch in TypeScript — history and hash modes, async navigation guards, redirects, scroll restoration, and race-safe transitions. History is injectable, so every test runs without a browser.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "vitest run"
+  },
+  "keywords": ["router", "spa", "history", "navigation", "guards", "build-your-own-x"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
